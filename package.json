@@ -70,6 +70,7 @@
 	},
 	"homepage": "https://github.com/dev-protocol/protocol#readme",
 	"resolutions": {
-		"node-forge": "1.4.4"
+		"node-forge": "1.4.4",
+		"**/request/form-data": "2.5.6"
 	}
 }
