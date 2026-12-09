@@ -68,5 +68,8 @@
 	"bugs": {
 		"url": "https://github.com/dev-protocol/protocol/issues"
 	},
-	"homepage": "https://github.com/dev-protocol/protocol#readme"
+	"homepage": "https://github.com/dev-protocol/protocol#readme",
+	"resolutions": {
+		"node-forge": "1.4.4"
+	}
 }
