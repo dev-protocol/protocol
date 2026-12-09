@@ -55,7 +55,8 @@
 	},
 	"dependencies": {
 		"@devprotocol/i-s-tokens": "2.0.1",
-		"@openzeppelin/contracts": "2.5.1"
+		"@openzeppelin/contracts": "2.5.1",
+		"cross-spawn": "^7.0.2"
 	},
 	"directories": {
 		"doc": "docs",
@@ -68,5 +69,8 @@
 	"bugs": {
 		"url": "https://github.com/dev-protocol/protocol/issues"
 	},
-	"homepage": "https://github.com/dev-protocol/protocol#readme"
+	"homepage": "https://github.com/dev-protocol/protocol#readme",
+	"resolutions": {
+		"node-forge": "1.4.4"
+	}
 }
