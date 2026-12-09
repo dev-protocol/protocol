@@ -55,8 +55,7 @@
 	},
 	"dependencies": {
 		"@devprotocol/i-s-tokens": "2.0.1",
-		"@openzeppelin/contracts": "2.5.1",
-		"cross-spawn": "^7.0.2"
+		"@openzeppelin/contracts": "2.5.1"
 	},
 	"directories": {
 		"doc": "docs",
